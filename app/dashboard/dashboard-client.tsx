@@ -16,6 +16,15 @@ export default function DashboardClient({ session }: { session: Session }) {
 
   return (
     <div className="bg-zinc-50 dark:bg-black">
+      {/* Background GIF */}
+      <div
+        className="absolute inset-0 z-0 opacity-15 pointer-events-none"
+        style={{
+          backgroundImage: "url('/homeback.gif')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-20 min-h-screen items-center justify-center">
         <h1 className="text-7xl text-center leading-22">Dashboard</h1>
         <button
