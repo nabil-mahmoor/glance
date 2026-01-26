@@ -13,7 +13,7 @@ export default function Navigation({ session }: { session: Session | null }) {
    }
 
   return (
-    <header className="border-b-2 border-white/20 sticky top-0 dark:bg-black">
+    <header className="border-b-1 border-white/20 sticky top-0 dark:bg-white/5 bg-[#0a0c10]/5 z-50 backdrop-blur-2xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
           <Link href="/" className="text-3xl font-bold">
