@@ -123,10 +123,8 @@ export default function Welcome() {
         </div>
 
         {/* Try Now Button */}
-        <Link href="/home"> 
-          <button className="px-12 py-4 bg-transparent border border-gray-500 rounded-full text-lg font-medium hover:bg-white hover:text-black transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)]">
+        <Link href="/home" className="px-12 py-4 bg-transparent border border-gray-500 rounded-full text-lg font-medium hover:bg-white hover:text-black transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)]">
             Try Now
-          </button>
         </Link>
       </div>
     </div>
