@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Poppins } from "next/font/google";
 import { headers } from "next/headers";
 import Navigation from "./components/Navigation";
-import Footer from "./components/Footer.tsx";
+import Footer from "./components/Footer";
 import "./globals.css";
 
 const geistSans = Geist({

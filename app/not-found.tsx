@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 export default function NotFound() {
   return (
-    <div className="relative min-h-screen ...">
+    <div className="relative min-h-screen">
       {/* Global CSS style for hide footer */}
       <style jsx global>{`
         footer {
@@ -21,7 +21,7 @@ export default function NotFound() {
         <div className="absolute bottom-[-10%] right-[-10%] w-[70%] h-[60%] bg-indigo-900/20 blur-[120px] rounded-full animate-glow" />
       </div>
 
-      <div className="z-10 text-center px-4 mb-50">
+      <div className="z-10 text-center px-4 mb-48">
         {/* Animated 404 Text */}
         <motion.h1 
           initial={{ opacity: 0, scale: 0.5 }}
